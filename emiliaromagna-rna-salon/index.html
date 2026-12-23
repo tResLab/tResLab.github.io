@@ -3,36 +3,1268 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Emilia-Romagna RNA Salon &mdash; tResLab</title>
-    <meta name="description" content="Emilia-Romagna RNA Salon &mdash; page under construction.">
+    <title>Emilia-Romagna RNA Salon</title>
+    <meta name="description" content="Emilia-Romagna RNA Salon: a regional meeting for researchers working on RNA biology.">
+    <link rel="icon" type="image/x-icon" href="./images/rna-salon-favicon.ico">
     <link rel="stylesheet" href="../css/style.css">
-    <style>
-        .page-logo {
-            display: block;
-            max-width: 280px;
-            width: 100%;
-            height: auto;
-            margin: 0 auto 1.5rem;
-        }
-    </style>
+    <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="salon">
     <header class="site-header">
-        <p class="site-title">tResLab</p>
+        <div class="site-branding">
+            <a href="/"><img class="site-logo" src="./images/logo-rna-society.png" alt="RNA Society"></a>
+            <a href="./"><img class="site-logo" src="./images/RNA Salon ER_prova logo.png" alt="RNA Salon Emilia-Romagna Logo"></a>
+        </div>
+        <button
+            class="menu-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="site-nav"
+            aria-label="Open menu"
+        >
+            <svg aria-hidden="true" viewBox="0 0 24 24">
+                <path d="M3 6h18M3 12h18M3 18h18" />
+            </svg>
+        </button>
+        <nav class="site-nav" id="site-nav">
+            <a href="#news">News &amp; Events</a>
+            <a href="#participants">Participants</a>
+            <a href="#team">Team</a>
+            <a href="#contact">Contact</a>
+        </nav>
     </header>
 
-    <main class="site-main">
-        <img class="page-logo" src="../images/RNA Salon ER_prova logo.jpg" alt="RNA Salon Emilia-Romagna logo">
-        <h1 class="page-title">Emilia-Romagna RNA Salon</h1>
-        <p class="notice">Page under construction</p>
-        <p class="lead">We are currently preparing this page. More information about the Emilia-Romagna RNA Salon will be available soon.</p>
-        <nav class="site-nav">
-            <a href="../">Home</a>
-        </nav>
+    <main>
+        <!-- HERO -->
+        <section class="hero" id="top">
+            <div class="container">
+                <div class="hero-grid">
+                    <div class="hero-brand">
+                        <img class="hero-logo" src="./images/RNA Salon ER_prova logo.png" alt="RNA Salon Emilia-Romagna logo">
+                    </div>
+                    <div class="hero-copy">
+                        <h1 class="visually-hidden">Emilia-Romagna RNA Salon</h1>
+                        
+                        <h2 class="hero-title">The Emilia-Romagna RNA research community</h2>
+                        <p class="hero-lead">Sharing ideas, fostering collaborations and advancing RNA biology.</p>
+                        <div class="hero-actions">
+                            <a class="button button-primary" href="#news">Events</a>
+                            <a class="button button-secondary" href="#team">About us</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- IN NUMBERS -->
+        <section class="section section-alt" id="numbers">
+            <div class="container">
+                <h2 class="section-title">The Salon in numbers</h2>
+                <p class="section-intro">A growing regional network of RNA scientists</p>
+
+                <ul class="bento-grid">
+                    <li class="bento-tile bento-tile--featured">
+                        <span class="bento-number">145</span>
+                        <span class="bento-label">Researchers</span>
+                        <span class="bento-caption">Passionate about RNA biology, from PhD students to principal investigators</span>
+                    </li>
+                    <li class="bento-tile bento-tile--wide">
+                        <span class="bento-number">19</span>
+                        <span class="bento-label">Research groups</span>
+                        <span class="bento-caption">Sharing expertise, techniques and ideas</span>
+                    </li>
+                    <li class="bento-tile">
+                        <span class="bento-number">6</span>
+                        <span class="bento-label">Cities</span>
+                        <span class="bento-caption">Across Emilia-Romagna</span>
+                    </li>
+                    <li class="bento-tile">
+                        <span class="bento-number">14</span>
+                        <span class="bento-label">Departments</span>
+                        <span class="bento-caption">Universities, hospitals and research institutes</span>
+                    </li>
+                </ul>
+
+                <p class="bento-footnote"><a href="#participants">Discover the participating groups &rarr;</a></p>
+            </div>
+        </section>
+        
+        <!-- ABOUT US -->
+        <section class="section" id="team">
+            <div class="container">
+                <h2 class="section-title">About us</h2>
+                <p class="section-intro">In recent years, insights into the complex life of RNA have revolutionized basic research 
+                    and unlocked transformative applications across multiple fields, particularly in <span class="section-emphasis">understanding and treating human disease</span>. </p>
+                <p class="section-intro">The Emilia-Romagna (ER) Salon is meant to bring together the <span class="section-emphasis">regional community of scientists passionate about RNA Biology</span>. </p>
+                <p class="section-intro">Leveraging the unique infrastructure of local research institutions his hub aims to <span class="section-emphasis">stimulate discussion and build synergies</span>
+                     to bridge the gap between basic discovery and clinical applications in the field of RNA biology. </p>
+                <p class="section-intro">We hold meetings in an variety of formats, in person and online, with the aim of creating a favorable environment serving as 
+                    an incubator that <span class="section-emphasis">accelerates ideas, projects and innovation</span></p>
+            </div>
+        </section>
+
+        <!-- NEWS & EVENTS -->
+        <section class="section section-alt" id="news">
+            <div class="container">
+                <h2 class="section-title">News &amp; Events</h2>
+
+                <div class="news-group">
+                    <h3 class="news-group-title">Coming soon</h3>
+                    <ul class="card-list">
+                        <li class="card">
+                            <time class="card-date" datetime="2026-01-14">
+                                <span class="card-day">14</span>
+                                <span class="card-month">Jan</span>
+                                <span class="card-year">2026</span>
+                            </time>
+                            <div class="card-body">
+                                <h3 class="card-title">RNA vulnerabilities in cancer: from discovery to targeted interventions</h3>
+                                <p class="card-meta">Virtual event (link will be provided soon)</p>
+                                <p>Dott. Francesco Nicassio &middot; tenured Senior Researcher at IIT</p>
+                            </div>
+                        </li>
+                        
+                    </ul>
+                </div>
+
+                <div class="news-group news-group--past">
+                    <h3 class="news-group-title">Past events</h3>
+                    <ul class="card-list">
+                        <li class="card card--past">
+                            <time class="card-date" datetime="2027-10-23">
+                                <span class="card-day">23-24</span>
+                                <span class="card-month">Oct</span>
+                                <span class="card-year">2027</span>
+                            </time>
+                            <div class="card-body">
+                                <h3 class="card-title">ABCD meeting</h3>
+                                <p class="card-meta">Reggio Emilia</p>
+                                <p>RNA Functional Biology: from Mechanisms to Models.</p>
+                            </div>
+                        </li>
+                        <li class="card card--past">
+                            <time class="card-date" datetime="2027-11-05">
+                                <span class="card-day">5</span>
+                                <span class="card-month">Nov</span>
+                                <span class="card-year">2027</span>
+                            </time>
+                            <div class="card-body">
+                                <h3 class="card-title">Kickoff meeting</h3>
+                                <p class="card-meta">Virtual event</p>
+                                <p>The founding kick-off meeting of the RNA Salon, focused on outlining our vision and discussing proposals for future activities</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- PARTICIPANTS -->
+        <section class="section" id="participants">
+            <div class="container">
+                <h2 class="section-title">Participants</h2>
+                <p class="section-intro">
+                    Research groups and institutions taking part in the Salon. Click on a group to learn more.
+                </p>
+
+                <div class="participant-cities">
+
+                    <!--
+                        Research group template:
+
+                        <details class="research-group">
+                            <summary class="group-summary">
+                                <span class="group-heading">
+                                    <h4 class="group-name">Group name</h4>
+                                    <span class="group-pi">PI name(s)</span>
+                                    <span class="group-institution">Institution &middot; Department</span>
+                                </span>
+                                <span class="group-toggle" aria-hidden="true"></span>
+                            </summary>
+                            <div class="group-body">
+                                <div class="group-field">
+                                    <h5 class="group-field-title">Participants at the RNA Salon</h5>
+                                    <ul class="group-list"><li>Name</li></ul>
+                                </div>
+                                <div class="group-field group-field--wide">
+                                    <h5 class="group-field-title">Research interests</h5>
+                                    <p>Text</p>
+                                </div>
+                                <div class="group-field group-field--wide">
+                                    <h5 class="group-field-title">Available techniques</h5>
+                                    <ul class="group-list"><li>Technique</li></ul>
+                                </div>
+                                <div class="group-field">
+                                    <h5 class="group-field-title">Links</h5>
+                                    <ul class="group-list group-links">
+                                        <li><a class="group-link" href="#" target="_blank" rel="noopener">Group website</a></li>
+                                        <li><a class="group-link" href="#" target="_blank" rel="noopener">Department website</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </details>
+                    -->
+
+                    <!-- Bologna -->
+                    <section class="participant-city">
+                        <h3 class="city-name">Bologna</h3>
+
+                        <div class="city-groups">
+                            <details class="research-group">
+                                <summary class="group-summary">
+                                    <span class="group-heading">
+                                        <h4 class="group-name">Molecular Biochemistry in Degenerative Disease (MoBiDD Lab)</h4>
+                                        <span class="group-pi">PIs: Stefania D'Adamo, Silvia Cetrullo, Claudia Zanna </span>
+                                        <span class="group-institution">University of Bologna (UNIBO) &middot; Department of Biomedical and Neuromotor Sciences (DIBINEM)</span>
+                                    </span>
+                                    <span class="group-toggle" aria-hidden="true"></span>
+                                </summary>
+                                <div class="group-body">
+                                    <div class="group-field">
+                                        <h5 class="group-field-title">Participants at the RNA Salon</h5>
+                                        <ul class="group-list">
+                                            <li>Stefania D'Adamo</li>
+                                            <li>Silvia Cetrullo</li>
+                                            <li>Claudia Zanna</li>
+                                            <li>Irene Bissoli</li>
+                                            <li>Francesco Alabiso</li>
+                                            <li>Aleksandra Seragnoli Chystyakova</li>
+                                        </ul>
+                                    </div>
+                                    <div class="group-field group-field--wide">
+                                        <h5 class="group-field-title">Research interests</h5>
+                                        <p>The MoBiDD Lab investigates how RNA regulation shapes cell function and contributes to disease.</p>
+                                        <p>We focus on small non-coding RNAs, including microRNAs, isomiRs and tRNA-derived fragments (tRFs).</p>
+                                        <p>We examine how RNAs and RNA-binding proteins regulate RNA stability, localization and translation, RNA granule dynamics, mitochondrial dynamics and protein quality control.</p>
+                                        <p>We explore how RNA biology intersects with mitochondrial dynamics and cellular responses to environmental exposures—the exposome—in osteoarthritis, cardiovascular diseases and neurodegenerative diseases with a mitochondrial pathogenesis.</p>
+                                        <p>Computational biology is central to our work, supporting the analysis and integration of complex molecular data and guiding experimental studies.</p>
+                                        <p>Collaborations with clinical teams at IRCCS Bellaria and IRCCS Sant’Orsola help us translate our research findings into clinically relevant insights.</p>
+                                    </div>
+                                    <div class="group-field group-field--wide">
+                                        <h5 class="group-field-title">Available techniques</h5>
+                                        <ul class="group-list">
+                                            <li><b>RNA profiling:</b> NGS, RNA-seq and small RNA-seq for miRNAs, isomiRs, tRFs and rRFs in cell models, organoids and patient samples.</li>
+                                            <li><b>Computational biology and bioinformatics:</b> NGS data processing; in silico target and subcellular localization prediction for miRNAs, isomiRs and tRFs; pathway enrichment (ORA/GSEA); RNA–RNA and RNA–protein interactome analysis; sequence- and structure-based prediction of protein LLPS propensity.</li>
+                                            <li><b>RNA interaction and translation assays:</b> RIP, RNA pull-down, RNA/protein co-immunoprecipitation and polysome profiling.</li>
+                                            <li><b>Functional and molecular analyses:</b> transient RNA or gene modulation using ASOs, siRNAs, plasmids and biotinylated small RNA mimics; RT-qPCR and Western blotting.</li>
+                                            <li><b>Protein quality control assays:</b> enzyme activity measurements, protein aggregation analysis.</li>
+                                            <li><b>Imaging and cellular analysis:</b> fluorescence and confocal microscopy with 3D image analysis, and live-cell monitoring with IncuCyte.</li>
+                                            <li><b>Mitochondrial metabolism:</b> Seahorse XF analysis of respiration, glycolysis and ATP production.</li>
+                                            <li><b>Biological models:</b> iPSC-derived organoids and differentiation models, primary patient-derived cultures, and human and animal cell lines.</li>
+                                        </ul>
+                                    </div>
+                                    <div class="group-field">
+                                        <h5 class="group-field-title">Links</h5>
+                                        <ul class="group-list group-links">
+                                            <li><a class="group-link" href="https://site.unibo.it/molecular-biochemistry-in-degenerative-diseases/en" target="_blank" rel="noopener">Research group website</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </details>
+
+                            <details class="research-group">
+                                <summary class="group-summary">
+                                    <span class="group-heading">
+                                        <h4 class="group-name">Computational Medicinal Chemistry</h4>
+                                        <span class="group-pi">PI: Matteo Masetti</span>
+                                        <span class="group-institution">University of Bologna (UNIBO) &middot; Department of Pharmacy and Biotechnology (FABIT)</span>
+                                    </span>
+                                    <span class="group-toggle" aria-hidden="true"></span>
+                                </summary>
+                                <div class="group-body">
+                                    <div class="group-field">
+                                        <h5 class="group-field-title">Participants at the RNA Salon</h5>
+                                        <ul class="group-list">
+                                            <li>Matteo Masetti</li>
+                                            <li>Stefano Bosio</li>
+                                        </ul>
+                                    </div>
+                                    <div class="group-field group-field--wide">
+                                        <h5 class="group-field-title">Research interests</h5>
+                                        <p>Our research group has extensive expertise in the development and application of advanced molecular simulation methodologies, ranging from atomistic molecular dynamics to multiscale and enhanced-sampling approaches. </p>
+                                        <p>We investigate the conformational dynamics and functional mechanisms of biomolecular systems, including RNA targets, and apply integrative computational strategies to characterize structural ensembles in closer agreement with experimental observations.</p>
+                                        <p>These approaches are further integrated with structure-based drug discovery workflows, including molecular docking, virtual screening, and binding free-energy calculations, to accelerate the identification, characterization, and optimization of bioactive compounds targeting challenging biomolecular systems.</p>
+                                    </div>
+                                    <div class="group-field group-field--wide">
+                                        <h5 class="group-field-title">Available techniques</h5>
+                                        <ul class="group-list">
+                                            <li>Molecular Dynamics simulations</li>
+                                            <li>Docking/Virtual Screening</li>
+                                            <li>Integrative Modeling</li>
+                                        </ul>
+                                    </div>
+                                    <div class="group-field">
+                                        <h5 class="group-field-title">Links</h5>
+                                        <ul class="group-list group-links">
+                                            <li><a class="group-link" href="https://fabit.unibo.it/en/research/research-groups/research-group-in-medicinal-computational-chemistry-coordinator-masetti?set_language=en" target="_blank" rel="noopener">Research group website</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </details>
+
+                            <details class="research-group">
+                                <summary class="group-summary">
+                                    <span class="group-heading">
+                                        <h4 class="group-name">Protein synthesis and translational control in human pathology</h4>
+                                        <span class="group-pi">PI: Lorenzo Montanaro</span>
+                                        <span class="group-institution">University of Bologna (UNIBO) &middot; Department of Medical and Surgical Sciences (DIMEC)</span>
+                                    </span>
+                                    <span class="group-toggle" aria-hidden="true"></span>
+                                </summary>
+                                <div class="group-body">
+                                    <div class="group-field">
+                                        <h5 class="group-field-title">Participants at the RNA Salon</h5>
+                                        <ul class="group-list">
+                                            <li>Lorenzo Montanaro</li>
+                                            <li>Federico Zacchini</li>
+                                            <li>Giulia Venturi</li>
+                                            <li>Guglielmo Rambaldelli</li>
+                                        </ul>
+                                    </div>
+                                    <div class="group-field group-field--wide">
+                                        <h5 class="group-field-title">Research interests</h5>
+                                        <p>"Our group investigates how alterations in ribosome biogenesis and protein synthesis contribute to cancer and inherited disorders.</p> 
+                                        <p>Working at the interface of RNA biology and clinical pathology, we aim to uncover disease mechanisms and identify biomarkers for diagnosis and prediction of treatment response.</p>
+                                        <p>Our research interests include the role of H/ACA box snoRNAs and rRNA pseudouridylation in cancer, and the functions of snoRNA-retaining transcripts (snoRTs) in tumour biology.</p>
+                                        <p>We explore how these RNA alterations affect ribosome function and translational regulation, alongside their potential as circulating cancer biomarkers. We also investigate rRNA isoforms in human tumours and the molecular pathogenesis of inherited ribosomopathies.</p>
+                                        <p>Our overarching goal is to connect RNA biology with clinically relevant questions through mechanistic and translational research."</p>
+                                    </div>
+                                    <div class="group-field group-field--wide">
+                                        <h5 class="group-field-title">Available techniques</h5>
+                                        <ul class="group-list">
+                                            <li>Cellular and molecular biology techniques, including mammalian cell culture, gene expression modulation, and RNA and protein analysis; RNA quantification by RT-qPCR and ddPCR, including snoRNAs, snoRNA-retaining transcripts and circulating RNAs; analysis of rRNA processing and modification; polysome profiling and measurement of protein synthesis to investigate translational regulation; ribosome functional assays to assess intrinsic ribosomal activity and translational fidelity. All experimental approaches are supported by bioinformatics analyses.</li>
+                                        </ul>
+                                    </div>
+                                    <div class="group-field">
+                                        <h5 class="group-field-title">Links</h5>
+                                        <ul class="group-list group-links">
+                                            <li><a class="group-link" href="https://dimec.unibo.it/en/research/research-areas/diagnostic-medicine/protein-synthesis-and-translational-control-in-human-pathology?set_language=en" target="_blank" rel="noopener">Research group website</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </details>
+
+                            <details class="research-group">
+                                <summary class="group-summary">
+                                    <span class="group-heading">
+                                        <h4 class="group-name">Laboratory of Cancer Genome Instability</h4>
+                                        <span class="group-pi">PI: Giovanni Capranico</span>
+                                        <span class="group-institution">University of Bologna (UNIBO) &middot; Department of Pharmacy and Biotechnology (FABIT)</span>
+                                    </span>
+                                    <span class="group-toggle" aria-hidden="true"></span>
+                                </summary>
+                                <div class="group-body">
+                                    <div class="group-field">
+                                        <h5 class="group-field-title">Participants at the RNA Salon</h5>
+                                        <ul class="group-list">
+                                            <li>Giovanni Capranico</li>
+                                            <li>Jessica Marinello</li>
+                                            <li>Giulia Miglietta</li>
+                                            <li>Marco Russo</li>
+                                            <li>Loris Meoni</li>
+                                            <li>Laura Cinti</li>
+                                            <li>Mattia Maghini</li>
+                                            <li>Giada Grottini</li>
+                                        </ul>
+                                    </div>
+                                    <div class="group-field group-field--wide">
+                                        <h5 class="group-field-title">Research interests</h5>
+                                        <p>Our group studies how non-canonical (non-B) DNA structures, mainly R-loops and G-quadruplexes (G4s), shape chromatin organization, gene expression and genome stability. We are particularly interested in the interplay between RNA and DNA during transcription: R-loops form when the nascent RNA re-anneals to the DNA template and can cooperate with G4s on the displaced strand to form "G-loops". A central theme of our work is DNA topoisomerase I (Top1), which we showed can either promote or suppress R-loop formation depending on the chromatin context. We also investigate how anticancer drugs targeting these structures, namely Top1 poisons and G4-binding ligands, induce R-loop-mediated DNA damage and micronuclei, thereby activating cGAS-STING innate immune signaling and interferon responses in cancer cells. By combining genome-wide mapping approaches, cell biology and the analysis of cancer genomic datasets, we aim to translate these mechanisms into new therapeutic strategies.</p>
+                                    </div>
+                                    <div class="group-field group-field--wide">
+                                        <h5 class="group-field-title">Available techniques</h5>
+                                        <ul class="group-list">
+                                            <li>Technique</li>
+                                            <li>Cell culture of human cancer cell lines and murine cells, including knockout and inducible models</li>
+                                            <li>Gene silencing by siRNA, plasmid transfection and doxycycline-inducible expression systems</li>
+                                            <li>Drug treatments with Top1 poisons and G4 ligands</li>
+                                            <li>DRIP (DNA:RNA hybrid immunoprecipitation) coupled to qPCR and sequencing (DRIP-seq)</li>
+                                            <li>Lorax-Seq and mNETseq for RNA Pol II pausing analysis </li>
+                                            <li>NGS library preparation and bioinformatic analysis of genome-wide datasets (R-loops, RNAPII, DSBs, replication timing)</li>
+                                            <li>Immunofluorescence and fluorescence microscopy of G-quadruplexes, R-loops, micronuclei, anaphase/ultrafine bridges and DNA damage markers (γH2AX)</li>
+                                            <li>Proximity ligation assay (PLA) for protein–protein interactions</li>
+                                            <li>DNA fiber assay for replication fork dynamics</li>
+                                            <li>Comet assay for DNA double-strand breaks</li>
+                                            <li>Cell-cycle synchronization and EdU/BrdU labelling, with flow cytometry analysis</li>
+                                            <li>Live-cell imaging of mitosis</li>
+                                            <li>Western blotting and RT-qPCR (gene expression, interferon and innate immune genes)</li>
+                                            <li>Analysis of public and cancer genomic datasets (e.g. TCGA)</li>
+                                        </ul>
+                                    </div>
+                                    <div class="group-field">
+                                        <h5 class="group-field-title">Links</h5>
+                                        <ul class="group-list group-links">
+                                            <li><a class="group-link" href="https://site.unibo.it/capranico-lab/en/research" target="_blank" rel="noopener">Research group website</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </details>
+
+                            <details class="research-group">
+                                <summary class="group-summary">
+                                    <span class="group-heading">
+                                        <h4 class="group-name">Ribosomal proteins (Ri-Pro)</h4>
+                                        <span class="group-pi">PI: Marianna Penzo</span>
+                                        <span class="group-institution">University of Bologna - Department of Medical and Surgical Sciences (DIMEC)</span>
+                                    </span>
+                                    <span class="group-toggle" aria-hidden="true"></span>
+                                </summary>
+                                <div class="group-body">
+                                    <div class="group-field">
+                                        <h5 class="group-field-title">Participants at the RNA Salon</h5>
+                                        <ul class="group-list">
+                                            <li>Marianna Penzo</li>
+                                            <li>Lorenza Bacci</li>
+                                            <li>Kamil Filipek</li>
+                                            <li>Federica Marchesini</li>
+                                        </ul>
+                                    </div>
+                                    <div class="group-field group-field--wide">
+                                        <h5 class="group-field-title">Research interests</h5>
+                                        <p>Our research focuses on understanding how alterations in ribosomal protein genes contribute to human disease. We study both inherited disorders, such as Diamond-Blackfan Anemia (DBA), and acquired cancers, including T-cell acute lymphoblastic leukemia (T-ALL), high-grade serous ovarian carcinoma, and osteosarcoma. Through national and international collaborations, we investigate the molecular mechanisms linking ribosome dysfunction to disease development. Our work combines basic and translational research to identify disease mechanisms, novel biomarkers, and therapeutic targets. Ultimately, we aim to support the development of more precise and personalized treatment strategies.</p>
+                                    </div>
+                                    <div class="group-field group-field--wide">
+                                        <h5 class="group-field-title">Available techniques</h5>
+                                        <ul class="group-list">
+                                            <li>Technique</li>
+                                            <li>Cell culture (primary and immortalyzed human derived models) </li>
+                                            <li>PCR/real time PCR/digital PCR</li>
+                                            <li>Western blot</li>
+                                            <li>Immunohisto/cyto chemistry</li>
+                                            <li>Flow cytometry</li>
+                                            <li>NGS (short reads, DNA and RNA seq)</li>
+                                            <li>Polysome profiling</li>
+                                            <li>Ribosomes purification</li>
+                                            <li>Cell free translation assays</li>
+                                        </ul>
+                                    </div>
+                                    <div class="group-field">
+                                        <h5 class="group-field-title">Links</h5>
+                                        <ul class="group-list group-links">
+                                            <li><a class="group-link" href="https://dimec.unibo.it/en/research/research-areas/diagnostic-medicine/ripro-ribosomal-proteins?set_language=en" target="_blank" rel="noopener">Institution website</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </details>
+
+                            <details class="research-group">
+                                <summary class="group-summary">
+                                    <span class="group-heading">
+                                        <h4 class="group-name">Mitochondrial Translational Medicine</h4>
+                                        <span class="group-pi">PI: Caterina Garone</span>
+                                        <span class="group-institution">University of Bologna (UNIBO) - Department of Experimental, Diagnostic and Specialty Medicine (DIMEC)</span>
+                                    </span>
+                                    <span class="group-toggle" aria-hidden="true"></span>
+                                </summary>
+                                <div class="group-body">
+                                    <div class="group-field">
+                                        <h5 class="group-field-title">Participants at the RNA Salon</h5>
+                                        <ul class="group-list">
+                                            <li>Caterina Garone</li>
+                                            <li>Sara Carli</li>
+                                        </ul>
+                                    </div>
+                                    <div class="group-field group-field--wide">
+                                        <h5 class="group-field-title">Research interests</h5>
+                                        <p>mRNA drugs in neurogenetics disorders; disease mechanisms in neurogenetics disorders</p>
+                                    </div>
+                                    <div class="group-field group-field--wide">
+                                        <h5 class="group-field-title">Available techniques</h5>
+                                        <ul class="group-list">
+                                            <li>iPSC generation from patients biological samples</li>
+                                            <li>Stem cell lineages derivation</li>
+                                            <li>Molecular genetics techniques</li>
+                                            <li>Genetic engineer with CRISPR/Cas9 technology</li>
+                                            <li>Confocal microscopy</li>
+                                        </ul>
+                                    </div>
+                                    <div class="group-field">
+                                        <h5 class="group-field-title">Links</h5>
+                                        <ul class="group-list group-links">
+                                            <li><a class="group-link" href="https://www.aosp.bo.it" target="_blank" rel="noopener">Institution website</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </details>
+
+                            <details class="research-group">
+                                <summary class="group-summary">
+                                    <span class="group-heading">
+                                        <h4 class="group-name">D'Uva Lab - Regenerative medicine</h4>
+                                        <span class="group-pi">PI: Gabriele D'Uva</span>
+                                        <span class="group-institution">University of Bologna (UNIBO) &middot; Department of Experimental, Diagnostic and Specialty Medicine (DIMEC)</span>
+                                        <span class="group-institution">IRCCS AUBO</span>
+                                    </span>
+                                    <span class="group-toggle" aria-hidden="true"></span>
+                                </summary>
+                                <div class="group-body">
+                                    <div class="group-field">
+                                        <h5 class="group-field-title">Participants at the RNA Salon</h5>
+                                        <ul class="group-list">
+                                            <li>Gabriele D'Uva</li>
+                                            <li>Chiara Bongiovanni</li>
+                                            <li>Carmen Miano</li>
+                                            <li>Silvia Mazzone</li>
+                                            <li>Ping Lee</li>
+                                            <li>Su Yang</li>
+                                        </ul>
+                                    </div>
+                                    <div class="group-field group-field--wide">
+                                        <h5 class="group-field-title">Research interests</h5>
+                                        <p>The group's research focuses on the molecular mechanisms regulating cardiac regeneration, with particular emphasis on cardiomyocyte proliferation, dedifferentiation, and cell cycle re-entry. The group investigates signaling pathways and transcriptional programs involved in cardiac maturation and regeneration, aiming to identify novel therapeutic strategies for heart repair. Building on this expertise, the group is expanding its research toward regenerative and protective strategies for other organs, particularly the kidney and liver. Additional research interests include the molecular mechanisms of anticancer therapy-induced cardiotoxicity and the regulation of cancer cell proliferation and differentiation.</p>
+                                    </div>
+                                    <div class="group-field group-field--wide">
+                                        <h5 class="group-field-title">Available techniques</h5>
+                                        <ul class="group-list">
+                                            <li>Murine primary cardiac cell isolation and culture</li>
+                                            <li>Mammalian cell culture</li>
+                                            <li>Living tissue slice preparation and ex vivo culture</li>
+                                            <li>modRNA-mediated gene overexpression and siRNA-mediated gene silencing in cultured cells</li>
+                                            <li>RNA extraction and gene expression analysis (RT-qPCR and RNA-seq data analysis)</li>
+                                            <li>Protein extraction and Western blotting</li>
+                                            <li>Immunofluorescence microscopy</li>
+                                            <li>Cell proliferation and cell cycle assays</li>
+                                            <li>In vivo mouse models of cardiac injury and cardiotoxicity</li>
+                                            <li>Histological analysis and echocardiography</li>
+                                        </ul>
+                                    </div>
+                                    <div class="group-field">
+                                        <h5 class="group-field-title">Links</h5>
+                                        <ul class="group-list group-links">
+                                            <li><a class="group-link" href="https://duvalab.com/" target="_blank" rel="noopener">Research group website</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </details>
+                            
+                            <details class="research-group">
+                                <summary class="group-summary">
+                                    <span class="group-heading">
+                                        <h4 class="group-name">Fornari Lab</h4>
+                                        <span class="group-pi">PI: Francesca Fornari </span>
+                                        <span class="group-institution">University of Bologna (UNIBO) &middot; Department of Life Quality Sciences (QUVI)</span>
+                                    </span>
+                                    <span class="group-toggle" aria-hidden="true"></span>
+                                </summary>
+                                <div class="group-body">
+                                    <div class="group-field">
+                                        <h5 class="group-field-title">Participants at the RNA Salon</h5>
+                                        <ul class="group-list">
+                                            <li>Francesca Fornari</li>
+                                            <li>Marco Bella</li>
+                                            <li>Clara Vianello</li>
+                                            <li>Veronica Casalini</li>
+                                            <li>Elisa Monti</li>
+                                        </ul>
+                                    </div>
+                                    <div class="group-field group-field--wide">
+                                        <h5 class="group-field-title">Research interests</h5>
+                                        <p>The research interest is the molecular characterization of hepatocellular carcinoma (HCC), with a particular focus on microRNA involvement in treatment response and metabolic reprogramming of cancer cells. The group is also focused on the identification of circulating biomarkers of treatment response in advanced cases. We use in vitro and in vivo models of HCC and biologic samples from patients. We established patient-derived primary 2D and 3D cell cultures and organoids from normal liver. </p>
+                                    </div>
+                                    <div class="group-field group-field--wide">
+                                        <h5 class="group-field-title">Available techniques</h5>
+                                        <ul class="group-list">
+                                            <li>Real Time PCR, Western Blot, 2D and 3D cell cultures (HCC), transient and stable transfections and gene silencing, patient-derived primary cell cultures and organoids, FACS, Incucyte, IHC, IF, circulating biomarkers, biochemical and biologic assays (2D and 3D cell viability, apoptosis, ROS, PAS staining, cell invasion, clonogenic assay). Xenograft mouse models and DEN-HCC rat model. </li>
+                                        </ul>
+                                    </div>
+                                    <div class="group-field">
+                                        <h5 class="group-field-title">Links</h5>
+                                        <ul class="group-list group-links">
+                                            <li><a class="group-link" href="https://www.unibo.it/sitoweb/francesca.fornari2" target="_blank" rel="noopener">Research group website</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </details>
+
+                            <details class="research-group">
+                                <summary class="group-summary">
+                                    <span class="group-heading">
+                                        <h4 class="group-name">Ferracin Lab - non-coding RNA and cancer biomarkers</h4>
+                                        <span class="group-pi">PI:Manuela Ferracin</span>
+                                        <span class="group-institution">University of Bologna - Department of Medical and Surgical Sciences (DIMEC)</span>
+                                    </span>
+                                    <span class="group-toggle" aria-hidden="true"></span>
+                                </summary>
+                                <div class="group-body">
+                                    <div class="group-field">
+                                        <h5 class="group-field-title">Participants at the RNA Salon</h5>
+                                        <ul class="group-list">
+                                            <li>Manuela Ferracin</li>
+                                            <li>Giorgio Durante</li>
+                                            <li>Elisabetta Broseghini</li>
+                                            <li>Maria Naddeo</li>
+                                            <li>Irene Salamon</li>
+                                            <li>Alessia Soru</li>
+                                            <li>Francesca Bianchi</li>
+                                            <li>Giulia Gallerani</li>
+                                            <li>Roberta Roncarati</li>
+                                        </ul>
+                                    </div>
+                                    <div class="group-field group-field--wide">
+                                        <h5 class="group-field-title">Research interests</h5>
+                                        <p>microRNAs as biomarkers in oncology</p>
+                                    </div>
+                                    <div class="group-field group-field--wide">
+                                        <h5 class="group-field-title">Available techniques</h5>
+                                        <ul class="group-list">
+                                            <li>NGS (Illumina and MGI): RNA seq and smallRNA seq library preparation and data analysis</li>
+                                            <li>Droplet digital PCR</li>
+                                            <li>RT-qPCR</li>
+                                            <li>Single-cell (spatial) transcriptomics</li>
+                                        </ul>
+                                    </div>
+                                    <div class="group-field">
+                                        <h5 class="group-field-title">Links</h5>
+                                        <ul class="group-list group-links">
+                                            <li><a class="group-link" href="https://site.unibo.it/ferracin-lab/en" target="_blank" rel="noopener">Research group website</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </details>
+                        </div>
+                    </section>
+
+                    <!-- Ferrara -->
+                    <section class="participant-city">
+                        <h3 class="city-name">Ferrara</h3>
+
+                        <div class="city-groups">
+                            <details class="research-group">
+                                <summary class="group-summary">
+                                    <span class="group-heading">
+                                        <h4 class="group-name">University of Ferrara (UNIFE)</h4>
+                                        <span class="group-pi"></span>
+                                        <span class="group-institution">University of Ferrara (UNIFE) &middot; Department of Translational Medicine and for Romagna</span>
+                                    </span>
+                                    <span class="group-toggle" aria-hidden="true"></span>
+                                </summary>
+                                <div class="group-body">
+                                    <div class="group-field">
+                                        <h5 class="group-field-title">Participants at the RNA Salon</h5>
+                                        <ul class="group-list">
+                                            <li>Stefano Volinia</li>
+                                            <li>Elisa Callegari</li>
+                                        </ul>
+                                    </div>
+                                    
+                                </div>
+                            </details>
+                        </div>
+                    </section>
+
+                    <!-- Meldola -->
+                    <section class="participant-city">
+                        <h3 class="city-name">Meldola (FC)</h3>
+
+                        <div class="city-groups">
+                            <details class="research-group">
+                                <summary class="group-summary">
+                                    <span class="group-heading">
+                                        <h4 class="group-name">Preclinic and Osteoncology Unit</h4>
+                                        <span class="group-pi">PI: Alessandro De Vita</span>
+                                        <span class="group-institution">IRST IRCCS "Dino Amadori" &middot; Unit Preclinic and Osteoncology</span>
+                                    </span>
+                                    <span class="group-toggle" aria-hidden="true"></span>
+                                </summary>
+                                <div class="group-body">
+                                    <div class="group-field">
+                                        <h5 class="group-field-title">Participants at the RNA Salon</h5>
+                                        <ul class="group-list">
+                                            <li>Alessandro De Vita</li>
+                                            <li>Silvia Vanni</li>
+                                        </ul>
+                                    </div>
+                                    <div class="group-field group-field--wide">
+                                        <h5 class="group-field-title">Research interests</h5>
+                                        <p>Our research group focuses on translational oncology, with particular emphasis on soft tissue sarcomas, bone metastases and rare cancers. Our main research interests include the genomic and transcriptomic characterization of tumors, the identification of molecular alterations and fusion transcripts, and the discovery of prognostic and predictive biomarkers. We are particularly interested in investigating gene expression profiles associated with tumor biology, drug sensitivity and resistance. Our research integrates next-generation sequencing, including RNA and miRNA sequencing, with patient-derived preclinical models, drug screening and computational approaches. A major goal is to elucidate the molecular determinants of therapeutic response and identify novel therapeutic targets. Through this multidisciplinary approach, we aim to advance precision medicine and develop personalized treatment strategies for patients with sarcomas.</p>
+                                    </div>
+                                    <div class="group-field group-field--wide">
+                                        <h5 class="group-field-title">Available techniques</h5>
+                                        <ul class="group-list">
+                                            <li>Automated DNA and RNA extraction with Maxwell RSC</li>
+                                            <li>Real-time and digital PCR (Applied Biosystem)</li>
+                                            <li>Next-generation sequencing (NGS), including whole-exome sequencing (WES), RNA sequencing (RNA-seq), miRNA sequencing and gene fusion detection on Illumina platforms (MiSeq, NextSeq 550, NovaSeq 6000)</li>
+                                            <li>Single-cell RNA sequencing (10x Genomics Chromium), spatial transcriptomic profiling (NanoString GeoMx DSP), flow cytometry (Attune) and cell sorting</li>
+                                            <li>Automated NGS library preparation (Hamilton)</li>
+                                            <li>Isolation and establishment of patient-derived primary tumor cell cultures</li>
+                                            <li>2D and 3D cell cultures, biomimetic scaffolds and hypoxic culture systems</li>
+                                            <li>Immunofluorescence (Nikon A1 confocal microscopy) and immunohistochemistry (Ventana)</li>
+                                            <li>Zebrafish xenograft models, live imaging and in vivo drug screening</li>
+                                            <li>Development and characterization of nanoparticles and liposomal drug delivery systems</li>
+                                        </ul>
+                                    </div>
+                                    <div class="group-field">
+                                        <h5 class="group-field-title">Links</h5>
+                                        <ul class="group-list group-links">
+                                            <li><a class="group-link" href="https://www.irst.emr.it/it/listituto/organizzazione/dipartimenti-aree-programma-per-innovazione-e-la-ricerca/dipartimento-oncologia-ed-ematologia-clinica-e-sperimentale/unit-preclinic-and-osteoncology" target="_blank" rel="noopener">Research group website</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </details>
+
+                            <details class="research-group">
+                                <summary class="group-summary">
+                                    <span class="group-heading">
+                                        <h4 class="group-name">Research in Immunotherapy-Clinical and Experimental Immunomonitoring platform (CLEM)</h4>
+                                        <span class="group-pi">PI: Jenny Bulgarelli</span>
+                                        <span class="group-institution">IRST IRCCS "Dino Amadori" &middot; SSD Advanced Cellular Therapies and Rare Tumors Unit</span>
+                                    </span>
+                                    <span class="group-toggle" aria-hidden="true"></span>
+                                </summary>
+                                <div class="group-body">
+                                    <div class="group-field">
+                                        <h5 class="group-field-title">Participants at the RNA Salon</h5>
+                                        <ul class="group-list">
+                                            <li>Jenny Bulgarelli</li>
+                                            <li>Michelangelo Cocchioni</li>
+                                        </ul>
+                                    </div>
+                                    <div class="group-field group-field--wide">
+                                        <h5 class="group-field-title">Research interests</h5>
+                                        <p>Our group specializes in translational and clinical immunomonitoring, focusing on peripheral blood profiling rather than tumor tissue to identify biomarkers and mechanisms of response or resistance to cancer immunotherapy. We apply these methodologies across multiple spontaneous and interventional clinical trials evaluating immunotherapies and advanced cellular therapies. To dissect tumor-specific immune responses and clonal dynamics, we employ multiparametric flow cytometry, multiplex immunoassays (Ella), ELISpot, alongside high-resolution genomic and transcriptomic platforms such as TCR-seq, scRNA-seq, and WES. Additionally, our group investigates cellular vesicles and novel nanoformulations designed for the targeted delivery of drugs and nucleic acids in melanoma and sarcoma.</p>
+                                    </div>
+                                    <div class="group-field group-field--wide">
+                                        <h5 class="group-field-title">Available techniques</h5>
+                                        <ul class="group-list">
+                                            <li>multiparametric flow cytometry</li>
+                                            <li>multiplex immunoassays (Ella)</li>
+                                            <li>ELISpot</li>
+                                            <li>high-resolution genomic and transcriptomic platforms (TCR-seq, scRNA-seq, and WES)</li>
+                                            <li>Nanoparticles tracking analysis</li>
+                                        </ul>
+                                    </div>
+                                    <div class="group-field">
+                                        <h5 class="group-field-title">Links</h5>
+                                        <ul class="group-list group-links">
+                                            <li><a class="group-link" href="https://www.irst.emr.it/it/listituto/organizzazione/dipartimenti-aree-programma-per-innovazione-e-la-ricerca/dipartimento-oncologia-ed-ematologia-clinica-e-sperimentale/immuno-gene-therapy-factory-igtf/imav-immune-microenvironment-adoptive-and-vaccine-approaches-platform" target="_blank" rel="noopener">Research group website</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </details>
+                        </div>
+                    </section>
+
+                    <!-- Modena -->
+                    <section class="participant-city">
+                        <h3 class="city-name">Modena</h3>
+
+                        <div class="city-groups">
+                            <details class="research-group">
+                                <summary class="group-summary">
+                                    <span class="group-heading">
+                                        <h4 class="group-name">Molecular Biology Laboratory of Retinal Degeneration (MOLEYE)</h4>
+                                        <span class="group-pi">PI: Valeria Marigo</span>
+                                        <span class="group-institution">University of Modena and Reggio Emilia (UNIMORE) &middot; Department of Life Sciences</span>
+                                    </span>
+                                    <span class="group-toggle" aria-hidden="true"></span>
+                                </summary>
+                                <div class="group-body">
+                                    <div class="group-field">
+                                        <h5 class="group-field-title">Participants at the RNA Salon</h5>
+                                        <ul class="group-list">
+                                            <li>Valeria Marigo</li>
+                                            <li>Andrea Bighinati</li>
+                                            <li>Elisa Adani</li>
+                                        </ul>
+                                    </div>
+                                    <div class="group-field group-field--wide">
+                                        <h5 class="group-field-title">Research interests</h5>
+                                        <p>We are interested in the study of molecular mechanism activated in rare diseases causing photoreceptor degeneration. Based on this knowledge we develop innovative RNA-based therapies for the delivery of neuroprotective factors in the degenerating retina.</p>
+                                    </div>
+                                    <div class="group-field group-field--wide">
+                                        <h5 class="group-field-title">Available techniques</h5>
+                                        <ul class="group-list">
+                                            <li>In vivo delivery of AAV and nanoparticles in the murine eye</li>
+                                            <li>In vivo analysis of the retina by OCT and fundoscopy</li>
+                                            <li>Histological and immunohistological analyses of the degenerating retina</li>
+                                        </ul>
+                                    </div>
+                                    <div class="group-field">
+                                        <h5 class="group-field-title">Links</h5>
+                                        <ul class="group-list group-links">
+                                            <!-- <li><a class="group-link" href="#" target="_blank" rel="noopener">Group website</a></li> -->
+                                            <li><a class="group-link" href="" target="_blank" rel="noopener">Department website</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </details>
+
+                            <details class="research-group">
+                                <summary class="group-summary">
+                                    <span class="group-heading">
+                                        <h4 class="group-name">Molecular Genetics</h4>
+                                        <span class="group-pi">PI: Carol Imbriano</span>
+                                        <span class="group-institution">University of Modena and Reggio Emilia (UNIMORE) &middot; Department of Life Sciences</span>
+                                    </span>
+                                    <span class="group-toggle" aria-hidden="true"></span>
+                                </summary>
+                                <div class="group-body">
+                                    <div class="group-field">
+                                        <h5 class="group-field-title">Participants at the RNA Salon</h5>
+                                        <ul class="group-list">
+                                            <li>Carol Imbriano</li>
+                                            <li>Silvia Belluti</li>
+                                            <li>Tommaso Martinelli</li>
+                                            <li>Arianna Rinaldi</li>
+                                        </ul>
+                                    </div>
+                                    <div class="group-field group-field--wide">
+                                        <h5 class="group-field-title">Research interests</h5>
+                                        <p>The research interests of the group focus on the molecular mechanisms underlying cancer progression and aggressiveness, with particular emphasis on transcriptional regulation and alternative splicing. A major focus is the transcription factor NF-Y and the role of its alternatively spliced isoforms in tumor cell plasticity and malignant progression. Our studies primarily investigate colorectal cancer, prostate cancer, and glioblastoma, exploring mechanisms driving epithelial-to-mesenchymal transition, invasion, and metastasis. Particular attention is devoted to metabolic reprogramming and interactions between cancer cells and the tumor microenvironment, especially macrophages and cancer-associated fibroblasts. We combine molecular and cellular biology approaches with omics analyses, 3D culture systems, and in vivo models to identify key drivers of tumor aggressiveness and novel therapeutic vulnerabilities.</p>
+                                    </div>
+                                    <div class="group-field group-field--wide">
+                                        <h5 class="group-field-title">Available techniques</h5>
+                                        <ul class="group-list">
+                                            <li><b>Cell culture and 3D models:</b> Primary and immortalized cell lines, 2D and 3D culture systems, multicellular spheroids, and tumor–stromal and tumor–immune cell co-cultures.</li>
+                                            <li><b>Molecular biology:</b> DNA and RNA extraction, PCR, RT-qPCR, gene expression and alternative splicing analyses, protein extraction and western blotting, immunofluorescence and immunocytochemistry.</li>
+                                            <li><b>Transcriptomic analyses:</b> RNA-seq data analysis, differential gene expression and pathway enrichment analyses.</li>
+                                            <li><b>Chromatin immunoprecipitation (ChIP):</b> Analysis of transcription factor binding to regulatory genomic regions.</li>
+                                            <li><b>Genetic manipulation:</b> Lentiviral transduction, stable cell line generation, gene overexpression and siRNA-mediated gene silencing.</li>
+                                            <li><b>Functional cellular assays:</b> Cell proliferation, cell cycle and apoptosis analysis by flow cytometry, cell viability, migration, invasion and epithelial-to-mesenchymal transition assays.</li>
+                                            <li><b>Cell imaging:</b> Fluorescence and confocal microscopy for cellular and molecular characterization.</li>
+                                        </ul>
+                                    </div>
+                                    <div class="group-field">
+                                        <h5 class="group-field-title">Links</h5>
+                                        <ul class="group-list group-links">
+                                            <li><a class="group-link" href="" target="_blank" rel="noopener">Center website</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </details>
+
+                            <details class="research-group">
+                                <summary class="group-summary">
+                                    <span class="group-heading">
+                                        <h4 class="group-name">Epidermal stem cell biology group (Enzo lab)</h4>
+                                        <span class="group-pi">PI: Elena Enzo</span>
+                                        <!-- nella versione italiana: Materno-Infantili e dell'Adulto, ma non in inglese -->
+                                        <span class="group-institution">Center for Regenerative Medicine (CMR)</span>
+                                    </span>
+                                    <span class="group-toggle" aria-hidden="true"></span>
+                                </summary>
+                                <div class="group-body">
+                                    <div class="group-field">
+                                        <h5 class="group-field-title">Participants at the RNA Salon</h5>
+                                        <ul class="group-list">
+                                            <li>Elena Enzo</li>
+                                            <li>Giulia Bergamini</li>
+                                            <li>Gaia Andrea Gozza</li>
+                                        </ul>
+                                    </div>
+                                    <div class="group-field group-field--wide">
+                                        <h5 class="group-field-title">Research interests</h5>
+                                        <p>The lab investigates how biochemical signals and the skin microenvironment control epidermal stem cell renewal and differentiation during wound healing. It studies the roles of FOXM1, DNA repair and metabolism in shaping keratinocyte fate. A central focus is how fibroblasts, the extracellular matrix and mechanical cues interact with epidermal cells to regulate stem cell self-renewal. The long-term goal is to identify signals that support healthy skin mainteinance, with potential applications in regenerative medicine</p>
+                                    </div>
+                                    <div class="group-field group-field--wide">
+                                        <h5 class="group-field-title">Available techniques</h5>
+                                        <ul class="group-list">
+                                            <li>single cell transcriptomics</li>
+                                            <li>immunohystochemistry</li>
+                                            <li>primary cell culture</li>
+                                            <li>cell irradiation</li>
+                                            <li>clonal analysis</li>
+                                            <li>lentiviral vector production</li>
+                                            <li>CRISPR ko</li>
+                                            <li>CRISPa</li>
+                                        </ul>
+                                    </div>
+                                    <div class="group-field">
+                                        <h5 class="group-field-title">Links</h5>
+                                        <ul class="group-list group-links">
+                                            <li><a class="group-link" href="https://www.cmr.unimore.it/chi-siamo/elena-enzo-2/" target="_blank" rel="noopener">Research group website</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </details>
+
+                            <details class="research-group">
+                                <summary class="group-summary">
+                                    <span class="group-heading">
+                                        <h4 class="group-name">Carra Lab</h4>
+                                        <span class="group-pi">PI: Serena Carra</span>
+                                        <span class="group-institution">University of Modena and Reggio Emilia (UNIMORE) &middot; Department of Biomedical, Metabolic and Neural Sciences</span>
+                                    </span>
+                                    <span class="group-toggle" aria-hidden="true"></span>
+                                </summary>
+                                <div class="group-body">
+                                    <div class="group-field">
+                                        <h5 class="group-field-title">Participants at the RNA Salon</h5>
+                                        <ul class="group-list">
+                                            <li>Serena Carra</li>
+                                            <li>Technicians: Laura Mediani, Francesco Antoniani</li>
+                                            <li>Post-doc: Valentina Secco, Samuele Crotti</li>
+                                            <li>PhD student: Maria Laura Morini</li>
+                                            <li>Research fellow: Fabiana Elefante</li>
+                                        </ul>
+                                    </div>
+                                    <div class="group-field group-field--wide">
+                                        <h5 class="group-field-title">Research interests</h5>
+                                        <p>The Carra Lab investigates the role of molecular chaperones in maintaining protein homeostasis and their involvement in neurodegenerative and neuromuscular diseases. Particular attention is devoted to small heat shock proteins (sHSPs), especially the HSPB family, and their role in regulating protein quality control and the dynamics of biomolecular condensates. The lab explores how alterations in condensate dynamics, aberrant phase transitions and protein aggregation contribute to cellular dysfunction and disease.. Research also focuses on post-translational modifications, such as SUMO2/3-ylation, in maintaining protein solubility under stressful and pathological conditions. In parallel, the lab investigates novel functions of molecular chaperones in the maintenance and regeneration of the neuromuscular system, aiming to identify potential therapeutic strategies for neurodegenerative and neuromuscular disorders.</p>
+                                    </div>
+                                    <div class="group-field group-field--wide">
+                                        <h5 class="group-field-title">Available techniques</h5>
+                                        <ul class="group-list">
+                                            <li>Cell culture: maintenance and manipulation of immortalized cell lines and iPSC-derived neuronal and muscle cells</li>
+                                            <li>Molecular biology: plasmid cloning, RT-qPCR, siRNA-mediated gene silencing and ChIP-qPCR</li>
+                                            <li>Protein biochemistry: protein extraction, Western blotting, co-immunoprecipitation and pull-down assays</li>
+                                            <li>Microscopy: immunofluorescence, live-cell imaging and FRAP.</li>
+                                            <li>Transcriptomics: RNA sequencing (RNA-seq; outsourced)</li>
+                            
+                                        </ul>
+                                    </div>
+                                    <div class="group-field">
+                                        <h5 class="group-field-title">Links</h5>
+                                        <ul class="group-list group-links">
+                                            <li><a class="group-link" href="https://bmn.unimore.it/en" target="_blank" rel="noopener">Department website</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </details>
+                        </div>
+                    </section>
+
+                    <!-- Parma -->
+                    <section class="participant-city">
+                        <h3 class="city-name">Parma</h3>
+
+                        <div class="city-groups">
+                            <details class="research-group">
+                                <summary class="group-summary">
+                                    <span class="group-heading">
+                                        <h4 class="group-name">Experimental Vaccinology</h4>
+                                        <span class="group-pi">PI: Gaetano Donofrio</span>
+                                        <span class="group-institution">University of Parma (UNIPR) &middot; Department of Veterinary Sciences (SMV)</span>
+                                    </span>
+                                    <span class="group-toggle" aria-hidden="true"></span>
+                                </summary>
+                                <div class="group-body">
+                                    <div class="group-field">
+                                        <h5 class="group-field-title">Participants at the RNA Salon</h5>
+                                        <ul class="group-list">
+                                            <li>Gaetano Donofrio</li>
+                                            <li>Vittorio Madia</li>
+                                        </ul>
+                                    </div>
+                                    <div class="group-field group-field--wide">
+                                        <h5 class="group-field-title">Research interests</h5>
+                                        <p>Gene delivery by Viral vectors and non-viral vectors</p>
+                                    </div>
+                                    <div class="group-field group-field--wide">
+                                        <h5 class="group-field-title">Available techniques</h5>
+                                        <ul class="group-list">
+                                            <li>Herpesvirus Vector (BAC recombineering)</li>
+                                            <li>Lentiviral Vector</li>
+                                            <li>Adenoviral vector</li>
+                                            <li>mRNA construct design</li>
+                                            <li>IVT</li>
+                                            <li>LNPs</li>
+                                        </ul>
+                                    </div>
+                                    <div class="group-field">
+                                        <h5 class="group-field-title">Links</h5>
+                                        <ul class="group-list group-links">
+                                            <li><a class="group-link" href="" target="_blank" rel="noopener">Department website</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </details>
+
+                            <details class="research-group">
+                                <summary class="group-summary">
+                                    <span class="group-heading">
+                                        <h4 class="group-name">Functional Genomics Lab @UNIPR</h4>
+                                        <span class="group-pi">PIs: Montanini Barbara, Morselli Marco</span>
+                                        <span class="group-institution">University of Parma (UNIPR) &middot; Department of Chemical, Life Sciences and Environmental Sustainability (SCVSA)</span>
+                                    </span>
+                                    <span class="group-toggle" aria-hidden="true"></span>
+                                </summary>
+                                <div class="group-body">
+                                    <div class="group-field">
+                                        <h5 class="group-field-title">Participants at the RNA Salon</h5>
+                                        <ul class="group-list">
+                                            <li>Montanini Barbara</li>
+                                            <li>Morselli Marco</li>
+                                            <li>Daniela Janeth Bonilla Cardenas</li>
+                                            <li>Pietro Falcini</li>
+                                            <li>Carlotta Boggi</li>
+                                            <li>Gaia Lipani</li>
+                                            <li>Giulia Nuozzi</li>
+                                            <li>Alberto Bolzoni</li>
+                                            <li>Maria Rosaria Lumare</li>
+                                            <li>Chiara Spallone</li>
+                                        </ul>
+                                    </div>
+                                    <div class="group-field group-field--wide">
+                                        <h5 class="group-field-title">Research interests</h5>
+                                        <p>"Our group investigates RNA-mediated mechanisms of gene regulation, with a particular focus on how RNA molecules interact with proteins and nucleic acids to control transcriptional and post-transcriptional regulatory programs. We study the role of regulatory non-coding RNAs and their molecular partners in shaping cell identity, differentiation and disease-associated cell states."</p>
+                                        <p>"In parallel, we are developing and studying RNA-based platforms for post-transcriptional regulation, including targeted transcript editing and targeted transcript degradation. We combine bulk RNA-seq, sc/snRNA-seq and spatial transcriptomics approaches to profile RNA-dependent gene expression programs across cells and tissues."</p>
+                                    </div>
+                                    <div class="group-field group-field--wide">
+                                        <h5 class="group-field-title">Available techniques</h5>
+                                        <ul class="group-list">
+                                            <li>NGS library preparation for transcriptomic applications;</li>
+                                            <li>Single-cell profiling (Chromium X);</li>
+                                            <li>Bioinformatic analysis of bulk RNA-seq, single-cell/single-nucleus RNA-seq and spatial transcriptomics datasets</li>
+                                        </ul>
+                                    </div>
+                                    <div class="group-field">
+                                        <h5 class="group-field-title">Links</h5>
+                                        <ul class="group-list group-links">
+                                            <li><a class="group-link" href="https://scvsa-servizi.campusnet.unipr.it/do/gruppi.pl/Show?_id=03ur" target="_blank" rel="noopener">Department website</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </details>
+
+                            <details class="research-group">
+                                <summary class="group-summary">
+                                    <span class="group-heading">
+                                        <h4 class="group-name">Bio-NanoTechnology Group</h4>
+                                        <span class="group-pi">PIs: Francesco Sansone, Alessandro Casnati</span>
+                                        <span class="group-institution">University of Parma (UNIPR) &middot; Department of Chemical, Life Sciences and Environmental Sustainability (SCVSA)</span>
+                                    </span>
+                                    <span class="group-toggle" aria-hidden="true"></span>
+                                </summary>
+                                <div class="group-body">
+                                    <div class="group-field">
+                                        <h5 class="group-field-title">Participants at the RNA Salon</h5>
+                                        <ul class="group-list">
+                                            <li>Francesco Sansone</li>
+                                            <li>Alessandro Casnati</li>
+                                            <li>Stefano Volpi</li>
+                                            <li>Laura Baldini</li>
+                                        </ul>
+                                    </div>
+                                    <div class="group-field group-field--wide">
+                                        <h5 class="group-field-title">Research interests</h5>
+                                        <p>Design, synthesis and characterization of ligands for biomacromolecules. In particular, of interest for RNA Salon, development of multivalent amphiphilic ligands, mainly based on macrocyclic calixarene scaffolds, able to bind, condense and deliver nucleic acids and nucleic acid mimics into cells, working as non-viral vectors. Expertise in peptide and carbohydrate chemistry is also exploited for the functionalization of such vectors with targeting units in order to develop targeted delivery systems. Design and synthesis of multivalent ligands for G-Quadruplexes</p>
+                                    </div>
+                                    <div class="group-field group-field--wide">
+                                        <h5 class="group-field-title">Available techniques</h5>
+                                        <ul class="group-list">
+                                            <li>Facilities for synthesis, purification and characterization of organic compounds</li>
+                                            <li>NMR (600 and 400 MHz spectrometers)</li>
+                                            <li>DLS/Zetasizer (Malvern Zetasizer Nano ZSP)</li>
+                                            <li>UV-Visible Spectroscopy</li>
+                                            <li>Fluorescence Spectroscopy</li>
+                                            <li>TECAN Spark</li>
+                                            <li>Circular Dichroism</li>
+                                            <li>Atomic Force Microscopy</li>
+                                            <li>Mass Spectrometry (ESI, Synapt, Orbitrap)</li>
+                                            <li>HPLC-MS</li>
+                                        </ul>
+                                    </div>
+                                    <div class="group-field">
+                                        <h5 class="group-field-title">Links</h5>
+                                        <ul class="group-list group-links">
+                                            <li><a class="group-link" href="https://personale.unipr.it/ugovdocenti/person/18056" target="_blank" rel="noopener">Department website</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </details>
+                        </div>
+                    </section>
+
+                    <!-- Reggio Emilia -->
+                    <section class="participant-city">
+                        <h3 class="city-name">Reggio Emilia</h3>
+
+                        <div class="city-groups">
+                            <details class="research-group">
+                                <summary class="group-summary">
+                                    <span class="group-heading">
+                                        <h4 class="group-name">Translational Research Laboratory (tRES Lab)</h4>
+                                        <span class="group-pi">Head of the lab: Alessia Ciarrocchi</span>
+                                        <span class="group-institution">AUSL-IRCCS Arcispedale Santa Maria Nuova of Reggio Emilia</span>
+                                    </span>
+                                    <span class="group-toggle" aria-hidden="true"></span>
+                                </summary>
+                                <div class="group-body">
+                                    <div class="group-field">
+                                        <h5 class="group-field-title">Functional Genomics</h5>
+                                        <ul class="group-list">
+                                            <li><b>PI: Alessia Ciarrocchi</b></li>
+                                            <li>Cristian Ascione</li>
+                                            <li>Pierluigi Di Chiaro</li>
+                                            <li>Elena Ferretti</li>
+                                            <li>Mila Gugnoni</li>
+                                            <li>Veronica Manicardi</li>
+                                            <li>Gloria Manzotti</li>
+                                            <li>Mariaelena Pistoni</li>
+                                            <li>Teresa Rossi</li>
+                                            <li>Elisa Salviato</li>
+                                            <li>Elena Slawitz</li>
+                                            <li>Federica Torricelli</li>
+                                            <li>Rebecca Vezzani</li>
+                                            <li>Emanuele Vitale</li>
+                                        </ul>
+                                    </div>
+                                    <div class="group-field">
+                                        <h5 class="group-field-title">Lung Cancer</h5>
+                                        <ul class="group-list">
+                                            <li><b>PI: Valentina Sancisi</b></li>
+                                            <li>Valentina Fantini</li>
+                                            <li>Alessandra Grieco</li>
+                                            <li>Chiara Salvarani</li>
+                                            <li>Giulio Verna</li>
+                                        </ul>
+                                    </div>
+                                    <div class="group-field">
+                                        <h5 class="group-field-title">Tumor Immunology</h5>
+                                        <ul class="group-list">
+                                            <li><b>PI: Francesca Reggiani</b></li>
+                                            <li>Federica Brienza</li>
+                                            <li>Federica Silvestri</li>
+                                        </ul>
+                                    </div>
+                                    <div class="group-field">
+                                        <h5 class="group-field-title">T-cell lymphoma</h5>
+                                        <ul class="group-list">
+                                            <li><b>PI: Valentina Fragliasso</b></li>
+                                            <li>Giulia Gambarelli</li>
+                                            <li>Selena Mallia</li>
+                                        </ul>
+                                    </div>
+                                    <div class="group-field">
+                                        <h5 class="group-field-title">B-cell lymphoma</h5>
+                                        <ul class="group-list">
+                                            <li><b>PI: Benedetta Donati</b></li>
+                                            <li>Cecilia Perrucci</li>
+                                        </ul>
+                                    </div>
+                                    <div class="group-field group-field--wide">
+                                        <h5 class="group-field-title">Research interests</h5>
+                                        <p>The Translational Research Laboratory (tRES_Lab) at AUSL-IRCCS operates as a multidisciplinary unit focused on oncological and onco-hematological diseases. Combining expertise in genomics, functional genomics, molecular biology, and molecular immunology, the lab investigates how alterations in genome sequence, function, and organization drive oncogenesis, tumor progression, and metastasis.</p>
+                                    </div>
+                                    <div class="group-field group-field--wide">
+                                        <h5 class="group-field-title">Available techniques</h5>
+                                        <ul class="group-list">
+                                            <li>Genomics and transcriptomics, molecular and cellular biology: Next-Generation Sequencing (NGS), digital and spatial profiling, single-cell analysis, flow cytometry and sorting, live-cell imaging, fluorescence microscopy.</li>
+                                        </ul>
+                                    </div>
+                                    <div class="group-field">
+                                        <h5 class="group-field-title">Links</h5>
+                                        <ul class="group-list group-links">
+                                            <li><a class="group-link" href="https://www.ausl.re.it/tRES_Lab" target="_blank" rel="noopener">Group website</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </details>
+                        </div>
+                    </section>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- TEAM -->
+        <section class="section section-alt" id="team">
+            <div class="container">
+                <h2 class="section-title">Team</h2>
+                <p class="section-intro">The organizing committee.</p>
+                <ul class="team-grid">
+                    <li class="member">
+                        <div class="member-photo" aria-hidden="true">
+                            <img src="./images/AlessiaCiarrocchi.jpg" alt="Alessia Ciarrocchi">
+                        </div>
+                        <h3 class="member-name">Alessia Ciarrocchi</h3>
+                        <p class="member-role">Head of the laboratory &middot; Translational Research Laboratory</p>
+                    </li>
+                    <li class="member">
+                        <div class="member-photo" aria-hidden="true">
+                            <img src="./images/LorenzoMontanaro.jpg" alt="Lorenzo Montanaro">
+                        </div>
+                        <h3 class="member-name">Lorenzo Montanaro</h3>
+                        <p class="member-role">Full Professor &middot; University of Bologna - Department of Medical and Surgical Sciences (DIMEC)</p>
+                    </li>
+                    <li class="member">
+                        <div class="member-photo" aria-hidden="true">
+                            <img src="./images/ManuelaFerracin.png" alt="Manuela Ferracin">
+                        </div>
+                        <h3 class="member-name">Manuela Ferracin</h3>
+                        <p class="member-role">Full Professor &middot; University of Bologna - Department of Medical and Surgical Sciences (DIMEC)</p>
+                    </li>
+                    <li class="member">
+                        <div class="member-photo" aria-hidden="true">
+                            <img src="./images/MilaGugnoni.jpg" alt="Mila Gugnoni">
+                        </div>
+                        <h3 class="member-name">Mila Gugnoni</h3>
+                        <p class="member-role">Senior HealthCare Researcher &middot; Translational Research Laboratory</p>
+                    </li>
+                    <li class="member">
+                        <div class="member-photo" aria-hidden="true">
+                            <img src="./images/MariannaPenzo.png" alt="Marianna Penzo">
+                        </div>
+                        <h3 class="member-name">Marianna Penzo</h3>
+                        <p class="member-role">Associate Professor &middot; University of Bologna - Department of Medical and Surgical Sciences (DIMEC)</p>
+                    </li>
+                    <li class="member">
+                        <div class="member-photo" aria-hidden="true">
+                            <img src="./images/EmanueleVitale.jpg" alt="Emanuele Vitale">
+                        </div>
+                        <h3 class="member-name">Emanuele Vitale</h3>
+                        <p class="member-role">Post-Doc Research Fellow &middot; Translational Research Laboratory</p>
+                    </li>
+                    <li class="member">
+                        <div class="member-photo" aria-hidden="true">
+                            <img src="./images/RebeccaVezzani.jpg" alt="Rebecca Vezzani">
+                        </div>
+                        <h3 class="member-name">Rebecca Vezzani</h3>
+                        <p class="member-role">PhD Student Fellow &middot; Translational Research Laboratory</p>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="section" id="contact">
+            <div class="container">
+                <h2 class="section-title">Contact and Media</h2>
+                <p class="section-intro">Get in touch and follow us.</p>
+
+                <div class="contact-links">
+                    <!-- Email -->
+                    <a href="mailto:rnasalon.emiliaromagna+sito@gmail.com"
+                    aria-label="Send us an email">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <rect x="3" y="5" width="18" height="14" rx="2"/>
+                            <path d="m3 7 9 6 9-6"/>
+                        </svg>
+                    </a>
+
+                    <!-- Instagram -->
+                    <a href="https://www.instagram.com/rnasalon_emiliaromagna"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="Instagram (opens in a new tab)">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <rect x="3" y="3" width="18" height="18" rx="5"/>
+                            <circle cx="12" cy="12" r="4"/>
+                            <circle cx="17.5" cy="6.5" r="1"/>
+                        </svg>
+                    </a>
+
+                    <!-- X -->
+                    <a href="https://x.com/RnaSalonER"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="X (opens in a new tab)">
+                        <svg viewBox="0 0 24 24" aria-hidden="true">
+                            <path d="M4 3L20 21H16.5L0.5 3H4Z"
+                                transform="translate(1.75 0)"
+                                stroke-linejoin="miter"/>
+                            <path d="M20 3L4 21"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </section>
     </main>
 
     <footer class="site-footer">
-        <p>tResLab</p>
+        <p>Emilia-Romagna RNA Salon &middot; <a href="./privacy-policy.html">Privacy Policy</a></p>
     </footer>
+    <script src="../js/main.js" defer></script>
 </body>
 </html>
